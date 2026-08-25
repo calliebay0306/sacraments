@@ -1,0 +1,95 @@
+body{
+text-align: center;
+color:#30352F;
+background-color: #FAF5ED;
+font-family: "Saira", serif;
+margin: 0;
+display: grid;
+place-items: center;
+}
+.navbar{
+display: flex;
+align-items: center;
+background-color: #536B55;
+padding: 15px 30px;
+margin-bottom: 20px;
+}
+.nav-links{
+list-style: none;
+display: flex;
+gap: 20px;
+margin: 0;
+padding: 0;
+}
+.nav-links a{
+color: #30352F;
+text-decoration: none;
+}
+.sacrament-title{
+text-align: center
+}
+.sacrament-image{
+width: 100%; max-width: 500px; height: auto;
+}
+span{
+  background-color: white;
+}
+.p1{
+color: white;
+}
+.sacrament-description1{
+color: white;
+}
+.sacrament-category1{
+color: white;
+}
+.box1{
+  margin: 0 auto;
+  width: 700px;
+  border: 2px solid #536B55;
+  border-radius: 10px;
+  background-color:#E8DCC4;
+  margin-bottom: 20px;
+}
+.box{
+  margin: 0 auto;
+  width: 700px;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: #536B55;
+  margin-bottom: 20px;
+}
+.box2{
+  margin: 0 auto;
+  width: 300px;
+  border: 2px solid #536B55;
+  border-radius: 10px;
+  background-color:#D8CDB8 ;
+  margin-bottom: 20px;
+}
+.box3{
+  margin: 0 auto;
+  width: 650px;
+  border: 2px solid black;
+  border-radius: 10px;
+  background-color: #536B55;
+  margin-bottom: 20px;
+}
+.box4{
+  margin: 0 auto;
+  width: 400px;
+  border: 2px solid #536B55;
+  border-radius: 10px;
+  background-color:#D8CDB8 ;
+  margin-bottom: 20px;
+}
+.vids{
+  border: 2px solid #536B55;
+  border-radius: 10px;
+  background-color: #D8CDB8;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+audio{
+  width: 200px;
+}
